@@ -1,0 +1,279 @@
+body{
+    background-image:url("https://i.postimg.cc/0NxrggzN/b7c6635d718443594fcd99a6b2feef1d.jpg");
+}
+#home{
+    color: transparent;
+}
+.nav ul{
+    margin-top: -3px;
+    height: 50px;
+    box-shadow: 0px 0px 5px ;
+    background-color: transparent;
+    position: fixed;
+    margin-left: -10px;
+    border-style: solid;
+    border-color: transparent;
+    backdrop-filter: blur(10px);
+    width: 320px;
+}
+.nav li{
+    transform: scale(1.1);
+    text-shadow: 0px 0px 5px white;
+    color: white;
+    margin: 8px;
+    list-style-type: none;
+    float: left;
+    text-decoration: underline;
+}
+.nav li:not(:hover){
+    text-decoration: none;
+    opacity: 0.6;
+    transition: 0.5 ease;
+    transform: scale(1.1);
+}
+.nav li:not(:active){
+    transition: 0.5s ease;
+    text-decoration: none;
+    opacity: 0.6;
+    transform: scale(1.1);
+}
+.nav li:active{
+    text-decoration: underline;
+transition: 0.5s ease;
+opacity: 1;
+}
+.nav li:hover{
+    text-decoration: underline;
+transition: 0.5s ease;
+opacity: 1;
+}
+h1{
+    font-family: "Kite One", sans-serif;
+    color: yellowgreen;
+    text-shadow: 0px 0px 5px yellow;
+    text-align: center;
+}
+h2{ 
+    font-family: "Kite One", sans-serif;
+    color: yellowgreen;
+    text-shadow: 0px 0px 5px yellow;
+    text-align: center;
+}
+.burger{
+     filter: drop-shadow(0px 0px 10px yellow);
+    border-radius: 100%;
+    float: right;
+    margin-top: -50px;
+    height: 150px;
+    width: 270;
+    margin-left: 150px;
+    animation-name: slideright;
+    animation-duration: 0.5s;
+}
+.tea{
+    filter: drop-shadow(0px 0px 10px brown);
+    margin-top: -50px;
+    float: left;
+    height: 170px;
+    width: 370;
+    animation-name: slideleft;
+    animation-duration: 1s;
+}
+@keyframes slideright{
+    from{transform: translateX(100%); }
+}
+@keyframes slideleft{
+    from{transform: translateX(-100%); }
+}
+hr{
+     color: black;
+}
+.p{
+    font-family: "Kite One", sans-serif;
+    color: yellowgreen;
+    text-align: center;
+    animation-name: slideright;
+    animation-duration: 0.5s;
+}
+p{
+    font-family: "Kite One", sans-serif;
+    color: yellowgreen;
+    text-align: center;
+    }
+.border{
+    border-radius: 20px;
+    border-width: 6px;
+    border-left-style: solid;
+    border-color: yellowgreen;
+}
+h3{
+    color: yellowgreen;
+    text-align: center;
+}
+.icon a{
+    text-decoration: none;
+}
+.icon i{
+    color: white;
+}
+i{
+margin-left: 20px;
+}
+.contact{
+    backdrop-filter: blur(10px);
+    background-color: transparent;
+    box-shadow: 0px 0px 10px black;
+    border-radius: 40px;
+    border-style: solid;
+    text-align: center;
+}
+.icon{
+    backdrop-filter: blur(10px);
+    background-color: transparent;
+    box-shadow: 0px 0px 5px black;
+    border-radius: 20px;
+    border-style: solid;
+}
+label{
+    font-size: 18px;
+    text-shadow: 0px 0px 5px yellow;
+    color: yellowgreen;
+}
+ .a{
+     font-size: 16px;
+    color: white;
+    background-color: transparent;
+    border-right: none;
+    border-left: none;
+    border-top: none;
+    height: 30px;
+}
+#submit{
+    border: none;
+    box-shadow: 0px 0px 5px white;
+    margin-left: -100px;
+    border-radius: 10px;
+    background-color: white;
+    width: 80px;
+    height: 30px;
+}
+textarea{
+    box-shadow: 0px 0px 5px white;
+    border-color: white;
+    width: 180px;
+    border-radius: 20px;
+}
+#submit:hover{
+    border-color: black;
+    box-shadow: 0px 0px 5px white;
+    color: white;
+    background-color: black;
+}
+#submit:active{
+    border-color: black;
+    box-shadow: 0px 0px 5px white;
+    color: white;
+    background-color: black;
+}
+.images .a{
+    text-decoration: none;
+    margin-left: 260px;
+    
+}
+.images{
+    display: inline-block;
+}
+.iborder{
+    text-align: center;
+    background-color: papayawhip;
+    border-radius: 10px;
+    width: 110px;
+    border-style: solid;
+}
+.iborderr{
+    margin-top: -231px;
+    margin-left: 117px;
+    text-align: center;
+    background-color: papayawhip;
+    border-radius: 10px;
+    width: 110px;
+    border-style: solid;
+}
+.iborderrr{
+    margin-top: -231px;
+    margin-left: 233px;
+    text-align: center;
+    background-color: papayawhip;
+    border-radius: 10px;
+    width: 110px;
+    border-style: solid;
+}
+.images img{
+     width: 100px;
+    height: 100px;
+    border-radius: 10px;
+  box-shadow: 0px 0px 5px black;
+  transition: 0.5s ease;
+}
+.images img:hover{
+    box-shadow: 0px 0px 10px black;
+    transform: scale(1.1);
+}
+.images img:active{
+    box-shadow: 0px 0px 10px black;
+    transform: scale(1.1);
+}
+.images img:not(:active){
+   
+}
+.images img:not(:hover){
+     opacity: 0.5;
+}
+.images button{
+    border-radius: 10px;
+    color: white;
+    border: none;
+    box-shadow: 0px 0px 5px black;
+    background-color: black;
+    width: 80px;
+    height: 30px;
+}
+.images button:hover{
+    color: black;
+    background-color:  white;
+    box-shadow: 0px 0px 10px black;
+   
+}
+.images button:active{
+     color: black;
+    background-color:  white;
+    box-shadow: 0px 0px 10px black; 
+}
+.welcome{
+    color: white;
+    border: none;
+    box-shadow: 0px 0px 5px black;
+    border-radius: 10px;
+    background-color: black;
+    width: 100px;
+    height: 50px;
+}
+.welcome:hover{
+    color: black;
+ box-shadow: 0px 0px 10px black;
+ border-radius: 10px;
+ background-color: white;
+ width: 110px;
+ height: 55px;
+ transition: 0.2s ease;
+}
+.welcome:active{
+    color: black;
+    box-shadow: 0px 0px 10px black;
+    border-radius: 10px;
+    background-color: white;
+    width: 110px;
+    height: 55px;
+     transition: 0.1s ease;
+}
+

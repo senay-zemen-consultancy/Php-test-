@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="cafe.css">
+    <title>NU ENBLA</title>
+</head>
+
+<body>
+   <br>
+  <br>
+  <br>
+  <br>
+  <h2>Order your meal with a free delivery🚚</h2>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+<form class="contact" action="send.php" method="POST" novalidate>
+    <br>
+  <label for="username">Username </label>
+  <br>
+  <input class="a" id="username" type="text" placeholder="username" required name="username">
+  <br>
+  <br>
+    <label for="email">Email </label>
+    <br>
+  <input class="a" id="email" type="email" placeholder="email" required name="email">
+  <br>
+  <br>
+    <label for="password">password </label>
+    <br>
+  <input class="a" id="password" type="password" placeholder="password" required name="password">
+  <br>
+  <br>
+   <label for="payment">Payment method</label>
+ <br>
+ <input class="a" id="payment" type="text" required placeholder="PayPal, Master Card,Bank,..." name="payment">
+ <br>
+ <br> 
+ <label for="bank">Account number</label>
+ <br>
+ <input class="a" id="bank" type="number" required name="account number">
+ <br>
+ <br>
+    <label for="amount">amount</label>
+    <br>
+ <input class="a" style="width: 30px;" id="amount" type="number" name="amount" placeholder="1">
+ <br>
+  <br>
+  <input id="submit" type="submit"  onclick="()">
+  <br>
+  <br>
+  <input type="hidden" name="_redirect" value="https://yourwebsite.com/thanks.html">
+
+</form>
+</body>
+
+</html>
